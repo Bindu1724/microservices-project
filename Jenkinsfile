@@ -19,7 +19,7 @@ pipeline {
             steps {
                 script {
                     withDockerRegistry(credentialsId: 'docker-cred', toolName: 'docker') {
-                        sh "docker push 9502651497cartservice:latest "
+                        sh "docker push 9502651497/cartservice:latest "
                     }
                 }
             }
